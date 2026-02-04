@@ -1,0 +1,765 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AFRICA FOOD</title>
+
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body{
+            font-family: Arial, sans-serif;
+            background: #000;
+            padding-top: 80px;
+            z-index: 1000;
+        }
+
+        /* HEADER ou ma BARRE DE NAVIGATION */
+        header{
+            position: fixed;
+            top: 0;
+            width: 100%;
+            padding: 15px 40px;
+            background: #444;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+            z-index: 1000;
+        }
+
+        .logo{
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .logo img{
+            width: 45px;
+            border-radius: 10px;
+        }
+
+        .logo span{
+            font-size: 22px;
+            font-style: italic;
+            color: beige;
+            text-shadow: 4px 8px 12px black;
+        }
+
+        nav ul{
+            list-style: none;
+            display: flex;
+            gap: 25px;
+        }
+
+        nav ul li a{
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            padding: 8px 12px;
+            transition: 0.5s ease;
+        }
+
+        nav ul li a:hover{
+            color: tomato;
+            border: 1px solid;
+        }
+
+        /* SECTION WELCOME */
+        .welcome{
+            height: 150vh;
+            color: white;
+            padding: 40px;
+            background: url(tasta.jpg) center/cover;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .welcome h1, .p1{
+            margin: 15px 0;
+            text-align: center;
+            font-size: 65px;
+            letter-spacing: 10px;
+            text-shadow: 2px 8px 18px black;
+        }
+
+        .welcome .p2{
+            font-size: 25px;
+            text-align: center;
+        }
+
+        /* SECTION ACCUEIL */
+        #Accueil{
+            height: 70vh;
+            color: black;
+            padding: 40px;
+            background: white;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        #Accueil h1{
+            padding: 15px;
+            margin-bottom: 35px;
+            color: rgb(77, 77, 71);
+            text-align: center;
+            text-shadow: 0px 5px 5px black;
+            border-bottom: 4px solid tomato;
+            border-radius: 5ex;
+        }
+        #Accueil h1:hover{
+            border-bottom: none;
+            border-top: 4px solid tomato;
+        }
+        #Accueil .in-accueil{
+            padding: 0 55px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 40px;
+        }
+        #Accueil .in-accueil .img{
+            width: 300px;
+            height: 250px;
+            border-radius: 15px;
+            background-color: beige;
+            animation: trans 3s linear;
+            transition: all 0.9s ease-in-out;
+        }
+        #Accueil .in-accueil .img img{
+            width: 300px;
+            height: 250px;
+             border-radius: 15px;
+        }
+        @keyframes trans{
+            0%{
+                transform: translate(6px);
+                box-shadow: 0px 5px 5px black;
+            }
+            50%{
+                transform: translate(0px);
+                box-shadow: 0px 5px 5px black;
+            }
+            100%{
+                transform: translate(2px);
+                box-shadow: 0px 5px 5px black;
+            }
+        }
+
+        #Accueil .in-accueil .text{
+            display: grid;
+            grid-template-rows: repeat(2, 1fr);
+            gap: 15px;
+        }
+
+        #Accueil .in-accueil .text h4{
+            text-align: center;
+            text-shadow: 0px 2px 4px black;
+            font-size: 18px;
+            color: cadetblue;
+            letter-spacing: 15px;
+        }
+
+        #Accueil .in-accueil .text p{
+            text-align: center;
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        }
+                        /* section A PROPOS */
+        .A-propos{
+            height: 99vh;
+            color: white;
+            padding: 40px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+      .A-propos h1{
+            padding: 15px;
+            margin-bottom: 35px;
+            color: rgb(77, 77, 71);
+            text-align: center;
+            text-shadow: 0px 5px 5px white;
+            border-bottom: 4px solid tomato;
+            border-radius: 5ex;
+            cursor: pointer;
+        }
+        .A-propos h1:hover{
+            border-bottom: none;
+            border-top: 4px solid tomato;
+        }
+        .A-propos .afrique{
+            padding: 40px;
+            display: grid;
+            grid-template-columns: repeat(5,1fr);
+            gap: 150px;
+            color: black;
+            width: 48rem;
+            height: 400px;
+            border-radius: 15px;
+            overflow-y: auto;
+            background:white;
+        }
+        .A-propos .afrique .afrique1{
+            width: 150%;
+            padding: 40px;
+            margin: 0px 20px;
+            border-radius: 15px;
+            box-shadow: 2px 4px 8px black;
+
+        }
+        .A-propos .afrique .afrique1 h3{
+            font-family: 'Times New Roman', Times, serif;
+            text-align: center;
+            margin-bottom: 8px;
+        }
+        .A-propos .afrique .afrique1 p{
+            font-weight: bold;
+            color: cadetblue;
+            text-align: center;
+            text-decoration: underline;
+            margin-bottom: 8px;
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        }
+        .A-propos .afrique .afrique1 p br ul li{
+            margin-bottom: 8px;
+            list-style: none;
+          
+        }
+        .Produits{
+            width: 100%;
+            height: 150vh;
+            color: black;
+            padding: 40px;
+            background: white;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        .Produits h1{
+            padding: 15px;
+            margin-bottom: 35px;
+            color: rgb(77, 77, 71);
+            text-align: center;
+            text-shadow: 0px 5px 5px black;
+            border-bottom: 4px solid tomato;
+            border-radius: 5ex;
+        }
+        .Produits h1:hover{
+             border-bottom: none;
+            border-top: 4px solid tomato;
+        }
+        .Produits p{
+            margin-bottom: 35px;
+            text-align: center;
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        }
+        .Produits .plats{
+            display: grid;
+            grid-template-columns: repeat(4,1fr);
+            place-items: center;
+            gap: 20px;
+            padding: 40px;
+            border-radius: 15px;
+            /* box-shadow: 2px 4px 8px black; */
+        }
+        .Produits .plats .plat1{
+            display: grid;
+            grid-template-rows: repeat(2,1fr);
+            place-items: center;
+            padding: 15px;
+            width: 250px;
+            border-radius: 15px;
+            box-shadow: 2px 4px 8px black;
+            transition: all 0.5s ease-in-out;
+        }
+        .Produits .plats .plat1:hover{
+            transform: translateY(5px);
+            box-shadow: 2px 4px 8px tomato;
+            transform: scale(1.2);
+        }
+        
+        .Produits .plats .plat1 .image{
+            border-radius: 15px;
+        width: 150px;
+            height: 120px;
+            background: #444;
+        }
+        .Produits .plats .plat1 .image img{
+            border-radius: 15px;
+            width: 150px;
+            height: 120px;
+        
+        }
+        .Produits .plats .plat1 .descrption h6{
+            margin-bottom: 6px;
+            text-align: center;
+            color: cadetblue;
+            font-size: 15px;
+        }
+                       /* section Contacts */
+    .Contacts{
+        width: 100%;
+        height: 70vh;
+        color: white;
+        padding: 40px;
+        background: black;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+    .Contacts h1{
+        padding: 15px;
+        margin-bottom: 35px;
+        color: rgb(77, 77, 71);
+        text-align: center;
+        text-shadow: 0px 5px 5px white;
+        border-bottom: 4px solid tomato;
+        border-radius: 5ex;
+    }
+     .Contacts h1:hover{
+            border-bottom: none;
+            border-top: 4px solid tomato;
+        }
+    .Contacts .Contacts-content{
+        display: grid;
+        grid-template-columns: repeat(2,1fr);
+        column-gap: 145px;
+        row-gap: 50px;
+        place-items: center;
+    }
+    .Contacts .Contacts-content .image{
+        width: 200px;
+        height: 40px;
+        border-radius: 15px;
+    }
+     .Contacts .Contacts-content .image span{
+        font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    }
+    .Contacts .Contacts-content .image img{
+        border-radius: 3px;
+        width: 50px;
+        height: 40px;
+    }
+     .Contacts .Contacts-content .image p a{
+        margin: 15px 0px;
+        text-decoration: none;
+        color :cadetblue;
+        font-weight: bold;
+    }
+    .Contacts .Contacts-content .image p {
+        color :cadetblue;
+        font-weight: bold;
+    }
+  
+    </style>
+</head>
+<body>
+<header>
+    <div class="logo">
+        <img src="logo.png" alt="Logo Cibus Africanus">
+        <span>AFRICA FOOD</span>
+    </div>
+    <nav>
+        <ul>
+            <li><a href="#Accueil">Accueil</a></li>
+            <li><a href="#A-propos">À-propos</a></li>
+            <li><a href="#Produits">Produits</a></li>
+            <li><a href="#Contacts">Contacts</a></li>
+        </ul>
+    </nav>
+    <style>
+        @media (max-width: 768px) {
+        header {
+            display: grid;
+            grid-template-rows: repeat(2,1fr);
+            place-items: center;
+            row-gap: 15px;
+            font-size: 12px; 
+        }
+     
+}
+    </style>
+</header>
+
+<section class="welcome">
+    <h1>WELCOME</h1>
+    <p class="p1">Cuisine Africaine</p>
+    <p class="p2">Découvrez le meilleur de la cuisine traditionnelle et saine d’Afrique.</p>
+    <style>
+        @media (max-width: 768px) {
+            .welcom{
+                width: 100%;
+            }
+        .welcome h1 {
+            font-size: 40px;
+        }
+        .welcome .p1 {
+            font-size: 30px;
+        }
+        .welcome .p2 {
+            font-size: 18px;
+        }
+    }
+    </style>
+</section>
+
+<section id="Accueil">
+    <h1>Accueil</h1>
+    <div class="in-accueil">
+        <div class="img">
+            <img src="Poulet Yassa.jpg" alt="Plat africain">
+        </div>
+        <div class="text">
+            <h4>AFRICA FOOD</h4>
+            <p>
+               AFRRICA FOOD met en valeur l'importance des mets Africain authentique et sains.
+            </p>
+        </div>
+    </div>
+    <style>
+        @media (max-width: 768px) {
+            #Accueil {
+                height: auto;
+            }
+            #Accueil .in-accueil {
+                flex-direction: column;
+                gap: 20px;
+            }
+            #Accueil .in-accueil .img {
+                width: 100%;
+                height: auto;
+            }
+            #Accueil .in-accueil .img img {
+                width: 100%;
+                height: auto;
+            }
+        }
+    </style>
+</section>
+
+<section class="A-propos" id="A-propos">
+    <h1>A-propos</h1>
+    <div class="afrique">
+        <div class="afrique1">
+            <h3>AFRIQUE DU NORD</h3>
+            <p>Mets Populaires:
+                <ul>
+                    <li>Couscous</li>
+                    <li>Tajine</li>
+                    <li>Chorba</li>
+                    <li>Brick</li>
+                    <li>Shakshouka</li>
+                    <li>Pastilla</li>
+                </ul>
+            </p>
+        </div>
+        <div class="afrique1">
+            <h3>AFRIQUE CENTRALE</h1>
+            <p>Mets Populaires: <br>
+               <ul>
+                    <li>Ndolé</li>
+                    <li>Poulet DG</li>
+                    <li>Saka-saka (feuilles de manioc)</li>
+                    <li>Fufu de manioc</li>
+                    <li>Mbongo tchobi</li>
+                    <li>Liboké</li>
+                </ul>
+            </p>
+        </div>
+        <div class="afrique1">
+            <h3>AFRIQUE DE L'EST</h1>
+            <p>Mets Populaires: <br>
+                <ul>
+                    <li>Ugali</li>
+                    <li>Injera</li>
+                    <li>Doro wat</li>
+                    <li>Nyama choma</li>
+                    <li>Pilau</li>
+                    <li>Sambusa</li>
+                </ul>
+            </p>
+        </div>
+        <div class="afrique1">
+            <h3>AFRIQUE DE L'OUEST</h1>
+            <p>Mets Populaires:</p>
+                <ul>
+                    <li>Couscous</li>
+                    <li>Tajine</li>
+                    <li>Chorba</li>
+                    <li>Brick</li>
+                    <li>Shakshouka</li>
+                    <li>Pastilla</li>
+                </ul>
+            </p>
+        </div>
+        <div class="afrique1">
+            <h3>AFRIQUE DU SUD</h1>
+            <p>Mets Populaires:</p>
+                <ul>
+                    <li>Pap</li>
+                    <li>Braai</li>
+                    <li>Bobotie</li>
+                    <li>Bunny chow</li>
+                    <li>Chakalaka</li>
+                    <li>Boerewors</li>
+                </ul>
+        </div>
+    </div>
+    <style>
+        @media (max-width: 768px) {
+            .A-propos .afrique {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 50px;
+                width: 100%;
+            }
+            .A-propos .afrique .afrique1 {
+                width: 100%;
+                padding: 20px;
+                margin: 0;
+            }
+        }
+    </style>
+</section>
+
+<section class="Produits" id="Produits">
+    <h1>Produits</h1>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Aliquam consequuntur eos saepe suscipit aut nobis dolores impedit modi at quo culpa, minima qui officiis rem sed neque.</p>
+    <div class="plats">
+    
+        <div class="plat1">
+           <div class="image">
+                <img src="poulet moambe.jpg" alt="Poulet moambe">
+           </div>
+           <div class="descrption">
+                <h6>TITRE</h6>
+               <p>Lorem ipsum dolor sit, elit. Accusantium perspiciatis deserunt, voluptate saepe, dignissimos </p>
+           </div>
+        </div>
+        <div class="plat1">
+           <div class="image">
+                <img src="Tiep bou dien.jpg" alt="Tiep bou dien">
+           </div>
+           <div class="descrption">
+                <h6>TITRE</h6>
+                <p>Lorem ipsum dolor sit, elit. Accusantium perspiciatis deserunt, voluptate saepe, dignissimos </p>
+           </div>
+        </div>
+        <div class="plat1">
+           <div class="image">
+                <img src="images.jpg" alt="atchieke + poisson">
+           </div>
+           <div class="descrption">
+                <h6>TITRE</h6>
+                <p>Lorem ipsum dolor sit, elit. Accusantium perspiciatis deserunt, voluptate saepe, dignissimos </p>
+           </div>
+        </div>
+        <div class="plat1">
+           <div class="image">
+                <img src="couscous.jpg" alt="couscous">
+           </div>
+           <div class="descrption">
+                <h6>TITRE</h6>
+                <p>Lorem ipsum dolor sit, elit. Accusantium perspiciatis deserunt, voluptate saepe, dignissimos </p>
+           </div>
+        </div>
+        <div class="plat1">
+           <div class="image">
+                <img src="bonava.jpg" alt="bonava">
+           </div>
+           <div class="descrption">
+                <h6>TITRE</h6>
+                <p>Lorem ipsum dolor sit, elit. Accusantium perspiciatis deserunt, voluptate saepe, dignissimos </p>
+           </div>
+        </div>
+        <div class="plat1">
+           <div class="image">
+                <img src="Jollof Rice, biltong.jpg" alt="jollof rice biltong">
+           </div>
+           <div class="descrption">
+                <h6>TITRE</h6>
+                <p>Lorem ipsum dolor sit, elit. Accusantium perspiciatis deserunt, voluptate saepe, dignissimos </p>
+           </div>
+        </div>
+        <div class="plat1">
+           <div class="image">
+                <img src="PATE ROUGE.PNG" alt="pATE rOUGE">
+           </div>
+           <div class="descrption">
+                <h6>TITRE</h6>
+                <p>Lorem ipsum dolor sit, elit. Accusantium perspiciatis deserunt, voluptate saepe, dignissimos </p>
+           </div>
+        </div>
+        <div class="plat1">
+           <div class="image">
+                <img src="CRINCRIN.PNG" alt="Crincrin + pate noire">
+           </div>
+           <div class="descrption">
+                <h6>TITRE</h6>
+                <p>Lorem ipsum dolor sit, elit. Accusantium perspiciatis deserunt, voluptate saepe, dignissimos </p>
+           </div>
+        </div>
+        <div class="liens-produits">
+            <a href="index3.html">Plus...</a>
+        </div>
+        <style>
+            .Produits .liens-produits{
+                margin-top: 30px;
+                
+            }
+            .Produits .liens-produits a{
+                text-decoration: none;
+                color: black;
+                font-weight: bold;
+                padding: 10px 20px;
+                border: 2px solid black;
+                border-radius: 10px;
+                transition: all 0.3s ease-in-out;
+            }
+            .liens-produits a:hover{
+                background: #000;
+                color: white;
+            }
+        </style>
+        <style>
+            @media (max-width: 1068px) {
+                .Produits{
+                    height: 100%;
+                }
+                .Produits .plats {
+                    grid-template-columns: repeat(2, 1fr);
+                    gap: 20px;
+                }
+                .Produits .plats .plat1 {
+                    width: 100%;
+                }
+            }
+        </style>
+</section>
+
+<section class="Contacts" id="Contacts">
+    <h1>Contacts</h1>
+    <div class="Contacts-content">
+            <div class="objet-contacts">
+                <div class="image">
+                    <!-- <img src="Telephone.png" alt="Téléphone"> -->
+                     <span>☎</span>
+                    <span>Téléphone</span>
+                    <p><a href="#">+229 01 00 00 00 00</a></p>
+                </div>
+            </div>
+            <div class="content-contact">
+                <div class="image">
+                    <!-- <img src="Localisation.png" alt="Localisation"> -->
+                     <span>🌍</span>
+                    <span>Localisation</span>
+                    <p><a href="#">ATLANTIQUE, AB-Calavi</a></p>
+                </div>
+            </div>
+            <div class="content-contact">
+                <div class="image">
+                    <!-- <img src="Mails.png" alt="Mails"> -->
+                    <span>📩</span>
+                    <span>Mails</span>
+                    <p><a href="#">AfricaFood@gmail.com</a></p>
+                </div>
+            </div>
+            <div class="content-contact">
+                <div class="image">
+                    <!-- <img src="Horloge.jpg" alt="Horaires"> -->
+                     <span>🕒</span>
+                    <span>Horaires</span>
+                    <p>7AM - 2PM</p>
+                </div>
+            </div>
+        </div>
+        <style>
+            @media (max-width: 768px) {
+                .Contacts{
+                    height: auto;
+                }
+            }
+        </style>
+     <style>
+        @media (max-width: 768px) {
+            .Contacts{
+                display: grid;
+                place-items: center;
+                row-gap: 15px;
+            }
+            .Contacts .Contacts-content {
+                display: grid;
+                grid-template-columns: repeat(1, 1fr);
+                row-gap: 15px;
+                gap: 30px;
+                
+            }
+            .Contacts .Contacts-content .image {
+                width: 100%;
+                text-align: center;
+            }
+            .Contacts .Contacts-content .image img {
+                margin-bottom: 10px;
+            }
+        }
+     </style>
+</section>
+
+<footer>
+    <p>Tout droit réservés</p>
+    <p>Copyright@2026</p>
+    <div class="emojis">
+        <span>🌍</span>
+        <span>☎</span>
+        <span>✈</span>
+    </div>
+    <div class="image">
+        <a href="#"><img src="facebook.png" alt="facebook"></a>
+        <a href="#"><img src="Whatsapp.png" alt="whatsapp"></a>
+        <a href="#"><img src="twitter.png" alt="twitter"></a>
+        <a href="#"><img src="Tiktok.png" alt="tiktok"></a>
+        <a href="#"><img src="youtube.png" alt="youtube"></a>
+    </div>
+</footer>
+
+<style>
+    footer{
+        width: 100%;
+        height: 225px;
+        background: #444;
+        color: whitesmoke;
+        display: grid;
+        place-items: center;
+    }
+    footer p{
+        font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', serif ;
+    }
+    footer .emojis{
+        cursor: pointer;
+        zoom: 2;
+        display: grid;
+        grid-template-columns: repeat(3,1fr);
+        column-gap: 15px;
+    }
+    footer .image{
+        display: grid;
+        grid-template-columns: repeat(5,1fr);
+        column-gap: 25px;
+    }
+    footer .image img{
+        color: aliceblue;
+        width: 40px;
+        height: 40px;
+        border-radius: 5px;
+        background: rgb(49, 49, 49);
+    }
+</style>
+</body>
+</html>
